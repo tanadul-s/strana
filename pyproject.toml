@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strana"
+version = "26.01"
+dependencies = [
+    "numpy",
+    "scipy",
+    "cupy-cuda12x",
+    "meshio",
+    "pyvista",
+    "embreex",
+    "trimesh",
+    "pyyaml",
+    "rich",
+    "pytest",
+    "pytest-xdist",
+]
+requires-python = ">= 3.12"
+authors = [{name = "Tanadul Somboonwong", email = "tanadul.sob@student.mahidol.ac.th"},]
+maintainers = [{name = "Tanadul Somboonwong", email = "tanadul.sob@student.mahidol.ac.th"},]
+description = "A Python package for FEM structural analysis"
+readme = "README.md"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-xdist",
+]
+cli = [
+    "click",
+    "rich",
+]
