@@ -1,0 +1,2 @@
+physics:
+  gravitational_acceleration: 9.81e+3   # mm/s^2
